@@ -37,5 +37,6 @@ int main(){
     printf("%f\n",gpa);
     printf("%c\n",grade);
 
+    printf("%d%.2f%c%s\n", age, gpa, grade, name); // you can chain variables together in a print statement 
     return 0;
 }
